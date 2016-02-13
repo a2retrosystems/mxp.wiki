@@ -1,5 +1,3 @@
-# Some notes on the WIZnet W5100 Ethernet controller
-
 ## Operation Modes
 
 ### MAC-Raw
