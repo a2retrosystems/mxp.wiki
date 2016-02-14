@@ -1,5 +1,3 @@
-## Operation Modes
-
 ### MAC-Raw
 
 In MAC-Raw mode the W5100 behaves pretty much like a CS8900A or a LAN91C96. The W5100 is usually only configured with a MAC address which is used by the W5100 to limit incoming frames to those sent to its MAC address (or broadcasts).
