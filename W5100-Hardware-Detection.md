@@ -5,17 +5,17 @@ I have chosen to use the Retry Time-value Register at 0x0017 for that purpose. T
 ### Sample Code
 
 ```
-lda base+0
+lda w5100+0
 ora #$03
-sta base+0
+sta w5100+0
 
 lda #$00
-sta base+1
+sta w5100+1
 lda #$17
-sta base+2
+sta w5100+2
 
 lda #$07^$D0
-eor base+3
-eor base+3
+eor w5100+3
+eor w5100+3
 beq found
 ```
