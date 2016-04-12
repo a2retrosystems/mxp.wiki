@@ -5,3 +5,5 @@
 [[W5100 Memory Buffer Access]]
 
 [[W5100 Hardware Detection]]
+
+[[W5100 Shared Access]]
