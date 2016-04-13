@@ -27,7 +27,7 @@ If the system already uses the W5100 the program must prepare for shared access 
 * RX Memory Size Register at 0x001A: 0x06
 * TX Memory Size Register at 0x001B: 0x06
 
-The program must **not** presume any valid values for the Gateway IP Address Register at 0x0001-0x004, the Subnet Mask Register at 0x0005-0x0008 and the Source IP Address Register at 0x000F-0x0012! The system may i.e. fully rely on UDP broadcasts or may even not use the W5100 at all but rather use shared access just as means to provide a prefered MAC address to the program.
+The program must **not** presume any valid values for the Gateway IP Address Register at 0x0001-0x004, the Subnet Mask Register at 0x0005-0x0008 and the Source IP Address Register at 0x000F-0x0012. The system may i.e. fully rely on UDP broadcasts or may even not use the W5100 at all but rather use shared access just as means to provide a prefered MAC address to the program.
 
 The program **must** use the MAC address found in the Source Hardware Address Register - especially for DHCP.
 
