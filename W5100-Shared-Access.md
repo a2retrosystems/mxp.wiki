@@ -43,9 +43,9 @@ If the program uses MAC-Raw mode and comes with its own ICMP responder it may wa
 
 ### Samples
 
-The W5100 code located in [udp.s](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/udp.s) and [tcp.s](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/tcp.s) with C test programs located in [udp_main.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/udp_main.c) and [tcp_main.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/tcp_main.c) follows the conventions for the _system_. 
+The W5100 code located in [udp.s](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/udp.s) and [tcp.s](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/tcp.s) (with C test programs located in [udp_main.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/udp_main.c) and [tcp_main.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/tcp_main.c)) follows the conventions for the _system_. 
 
-The W5100 code located in [stream.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/stream.c) with a test program representing the upper layers located in [stream_main.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/stream_main.c) and [w5100.s](https://github.com/oliverschmidt/ip65/blob/master/drivers/w5100.s) follows the conventions for the _program_.
+The W5100 code located in [stream.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/stream.c) (with a test program representing the upper layers located in [stream_main.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/stream_main.c)) and [w5100.s](https://github.com/oliverschmidt/ip65/blob/master/drivers/w5100.s) follows the conventions for the _program_.
 
 There's a test program located in [shared.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/shared.c) that includes both [udp.s](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/udp.s) and [stream.c](https://github.com/a2retrosystems/mxp/blob/master/w5100/demo/stream.c) to demonstrate the actual shared access.
 
