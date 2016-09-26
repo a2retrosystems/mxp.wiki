@@ -15,7 +15,9 @@ Please note that U2D is (in contrast to VEDRIVE) not compatible with the LANceGS
 
 ###Files
 
-**U2D** - The U2D installer/uninstaller (intended to be run from BASIC.SYSTEM)  
-**U2D.SYSTEM** - A (tiny) starter for U2D (intended to be run from a ProDOS selector)  
-**U2D.SETUP** - A (simple) BASIC program to create a U2D configuration file  
-**U2D.CONFIG** - A U2D configuration file created by U2D.SETUP  
+**U2D** - the U2D installer/uninstaller (intended to be run from BASIC.SYSTEM)  
+**U2D.SYSTEM** - a (tiny) starter for U2D (intended to be run from a ProDOS selector)  
+**U2D.SETUP** - a (simple) BASIC program to create a U2D configuration file  
+**U2D.CONFIG** - a U2D configuration file created by U2D.SETUP
+
+###Operation
