@@ -1,0 +1,1 @@
+Uther II Drive (U2D) is a [ADTPro Virtual Drive](http://adtpro.sourceforge.net/vdrive.html) Ethernet client like [VEDRIVE](http://adtpro.sourceforge.net/vdrive.html#Ethernet) coming with ATDPro.
