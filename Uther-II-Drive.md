@@ -28,14 +28,21 @@ First of all you need to run **U2D.SETUP** to create a configuration file. You w
 * you preference on audio feedback (a click for every 512 byte block read or written)
 
 Then run **U2D** (or **U2D.SYSTEM**) to install Uther II Drive. It will:
+* get an IP address via DHCP
+* resolve a DNS name of the ADTPro server
 * detect all Disk II drives connected to ProDOS and disconnect them
 * connect the two ADTPro virtual hard drives as **S1,D1** and **S1,D2**
+
+When you're done with Uther II Drive just run **U2D** again to uninstall it. That will:
+* reload the Disk II driver from the file **PRODOS**
+* disconnect the two ADTPro virtual hard drives
+* reconnect all devices disconnected by Uther II Drive
 
 ###Notes
 
 Uther II Drive places the virtual hard drives at the end of the ProDOS device table just before the **/RAM** device (if present). This way:
 * programs intending to disconnect **/RAM** but only looking for it at the end of the device table still find it there
-* ProDOS volumes are searched from fast devices to slow devices (**/RAM** -> virtual hard drives -> real drives)
+* ProDOS volumes are searched from fast devices to slow devices (**/RAM** > virtual hard drives > real drives)
 
 If **U2D** was run via **U2D.SYSTEM** and there was an error detected then you will be asked to press a key before you are returned to the ProDOS selector. Hence if **U2D.SYSTEM** just flickers the screen then everything is supposed to have worked just fine.
 
@@ -43,3 +50,5 @@ Uther II Drive file reads are - independently from the current ProDOS prefix - a
 * **U2D.SYSTEM** reads **U2D**
 * **U2D** reads **U2D.CONFIG**
 * **U2D** reads **PRODOS**
+
+Uninstalling Uther II Drive requires at least ProDOS 1.8.
